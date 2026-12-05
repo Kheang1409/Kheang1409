@@ -138,7 +138,7 @@ Developed and maintained business applications and RESTful APIs using C#, .NET, 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kheang1409/Kheang1409/main/profile-3d-contrib/profile-default-view.svg" alt="3D Contribution Graph" width="780" />
+<img src="https://raw.githubusercontent.com/Kheang1409/Kheang1409/main/profile-3d-contrib/profile-gitblock.svg" alt="3D Contribution Graph" width="780" />
 
 <br><br>
 
@@ -153,7 +153,7 @@ Developed and maintained business applications and RESTful APIs using C#, .NET, 
   </tr>
   <tr>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kheang1409&hide_border=true" alt="GitHub Streak" width="380" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Kheang1409&show_icons=true&count_private=true&hide_border=true&include_all_commits=true" alt="GitHub Stats" width="380" />
     </td>
     <td align="center" style="padding: 0 12px;">
       <img src="https://github-profile-trophy.vercel.app/?username=Kheang1409&theme=flat&row=1&column=7&margin-h=12&margin-w=12&no-bg=true" alt="GitHub Trophies" width="380" />
