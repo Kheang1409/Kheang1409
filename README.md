@@ -145,18 +145,18 @@ Developed and maintained business applications and RESTful APIs using C#, .NET, 
 <table>
   <tr>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kheang1409&theme=default" alt="GitHub Stats" width="380" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kheang1409&theme=transparent" alt="GitHub Stats" width="380" />
     </td>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kheang1409&theme=default" alt="Top Languages" width="380" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kheang1409&theme=transparent" alt="Top Languages" width="380" />
     </td>
   </tr>
   <tr>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kheang1409&theme=default" alt="Most Commit Language" width="380" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kheang1409&theme=transparent" alt="Most Commit Language" width="380" />
     </td>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kheang1409&theme=default" alt="GitHub Profile Summary" width="380" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kheang1409&theme=transparent" alt="GitHub Profile Summary" width="380" />
     </td>
   </tr>
 </table>
