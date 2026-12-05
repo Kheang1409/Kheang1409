@@ -145,15 +145,15 @@ Developed and maintained business applications and RESTful APIs using C#, .NET, 
 <table>
   <tr>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-readme-stats.vercel.app/api?username=Kheang1409&show_icons=true&count_private=true&hide_border=true" alt="GitHub Stats" width="380" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Kheang1409&show_icons=true&count_private=true&hide_border=true&cache_seconds=86400" alt="GitHub Stats" width="380" />
     </td>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kheang1409&hide_border=true&langs_count=8&layout=compact" alt="Top Languages" width="380" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kheang1409&hide_border=true&langs_count=8&layout=compact&cache_seconds=86400" alt="Top Languages" width="380" />
     </td>
   </tr>
   <tr>
     <td align="center" style="padding: 0 12px;">
-      <img src="https://github-readme-stats.vercel.app/api?username=Kheang1409&show_icons=true&count_private=true&hide_border=true&include_all_commits=true" alt="GitHub Stats" width="380" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Kheang1409&show_icons=true&count_private=true&hide_border=true&include_all_commits=true&cache_seconds=86400" alt="GitHub Stats" width="380" />
     </td>
     <td align="center" style="padding: 0 12px;">
       <img src="https://github-profile-trophy.vercel.app/?username=Kheang1409&theme=flat&row=1&column=7&margin-h=12&margin-w=12&no-bg=true" alt="GitHub Trophies" width="380" />
