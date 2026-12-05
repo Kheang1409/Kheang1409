@@ -78,17 +78,17 @@ Developed and maintained business applications and RESTful APIs using C#, .NET, 
   <tr>
     <td valign="top" style="padding: 16px 24px 16px 0; width: 33%;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Languages</strong><br>
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/c%23.svg" alt="C#" height="32" width="32" title="C#" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/python.svg" alt="Python" height="32" width="32" title="Python" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/javascript.svg" alt="JavaScript" height="32" width="32" title="JavaScript" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/programming%20languages/typescript.svg" alt="TypeScript" height="32" width="32" title="TypeScript" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/social%20icons/html5.svg" alt="SQL" height="32" width="32" title="SQL/T-SQL" />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=cs,py,js,ts,postgres" alt="C#, Python, JavaScript, TypeScript, SQL" />
+      </a>
+      <br><span style="font-size: 0.75rem; color: #6e6e73;">C# • Python • JavaScript • TypeScript • SQL/T-SQL</span>
     </td>
     <td valign="top" style="padding: 16px 24px 16px 0; width: 33%;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Backend &amp; Frameworks</strong><br>
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/frameworks/nodejs.svg" alt=".NET" height="32" width="32" title=".NET / .NET Core / ASP.NET Core" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/frameworks/react.svg" alt="Blazor" height="32" width="32" title="Blazor" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/frameworks/spring.svg" alt="Entity Framework Core" height="32" width="32" title="Entity Framework Core / Dapper" />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=dotnet,spring" alt=".NET, Spring" />
+      </a>
+      <br><span style="font-size: 0.75rem; color: #6e6e73;">.NET / .NET Core / ASP.NET Core • Blazor • Entity Framework Core • Dapper • RESTful APIs • Dependency Injection</span>
     </td>
     <td valign="top" style="padding: 16px 0; width: 34%;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Architecture &amp; Design</strong><br>
@@ -98,36 +98,37 @@ Developed and maintained business applications and RESTful APIs using C#, .NET, 
   <tr>
     <td valign="top" style="padding: 16px 24px 16px 0;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Databases &amp; Messaging</strong><br>
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/databases/postgresql.svg" alt="PostgreSQL" height="32" width="32" title="PostgreSQL" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/databases/mongodb.svg" alt="MongoDB" height="32" width="32" title="MongoDB" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/databases/redis.svg" alt="Redis" height="32" width="32" title="Redis" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/databases/mysql.svg" alt="SQL Server" height="32" width="32" title="SQL Server" />
-      <span style="font-size: 0.875rem; margin-left: 8px;">Kafka, Query Optimization, Indexing, Stored Procedures</span>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,kafka" alt="PostgreSQL, MongoDB, Redis, SQL Server, Kafka" />
+      </a>
+      <br><span style="font-size: 0.75rem; color: #6e6e73;">PostgreSQL • MongoDB • Redis • SQL Server • Kafka • Query Optimization • Indexing • Stored Procedures</span>
     </td>
     <td valign="top" style="padding: 16px 24px 16px 0;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Cloud &amp; DevOps</strong><br>
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/cloud/amazon.svg" alt="AWS" height="32" width="32" title="AWS (Lambda, EC2, S3, RDS)" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/cloud/azure.svg" alt="Azure" height="32" width="32" title="Azure Functions, Azure App Service" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/cloud/docker.svg" alt="Docker" height="32" width="32" title="Docker" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/cloud/terraform.png" alt="Kubernetes" height="32" width="32" title="Kubernetes" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/cloud/github.svg" alt="GitHub Actions" height="32" width="32" title="GitHub Actions, Azure DevOps, CI/CD" />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,githubactions,terraform" alt="AWS, Azure, Docker, Kubernetes, GitHub Actions, Terraform" />
+      </a>
+      <br><span style="font-size: 0.75rem; color: #6e6e73;">AWS (Lambda, EC2, S3, RDS) • Azure Functions/App Service • Docker • Kubernetes • GitHub Actions • Azure DevOps • CI/CD • Terraform</span>
     </td>
     <td valign="top" style="padding: 16px 0;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Security &amp; Reliability</strong><br>
-      <span style="font-size: 0.875rem;">OAuth 2.0, JWT, RBAC, Transaction Management, Transactional Outbox, Background Jobs, Logging, Monitoring</span>
+      <span style="font-size: 0.875rem;">OAuth 2.0 • JWT • RBAC • Transaction Management • Transactional Outbox • Background Jobs • Logging • Monitoring</span>
     </td>
   </tr>
   <tr>
     <td valign="top" style="padding: 16px 24px 16px 0;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Testing &amp; Practices</strong><br>
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/others/git.svg" alt="Git" height="32" width="32" title="Git" />
-      <span style="font-size: 0.875rem; margin-left: 8px;">Unit Testing, Integration Testing, Architecture Testing, Automated Testing, Code Reviews, Agile/Scrum</span>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,git" alt="Jest, Vitest, Cypress, Selenium, Git" />
+      </a>
+      <br><span style="font-size: 0.75rem; color: #6e6e73;">Unit Testing • Integration Testing • Architecture Testing • Automated Testing • Git • Code Reviews • Agile/Scrum</span>
     </td>
     <td valign="top" style="padding: 16px 24px 16px 0;">
       <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Additional Technologies</strong><br>
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/frameworks/react.svg" alt="React" height="32" width="32" title="React" />
-      <img src="https://raw.githubusercontent.com/bablubambal/All_logo_and_pictures/1ac69ce5fbc389725f16f989fa53c62d6e1b4883/frameworks/angular.svg" alt="Angular" height="32" width="32" title="Angular" />
-      <span style="font-size: 0.875rem; margin-left: 8px;">SignalR, LLM API Integration, RAG</span>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=react,angular,pytorch,tensorflow" alt="React, Angular, PyTorch, TensorFlow" />
+      </a>
+      <br><span style="font-size: 0.75rem; color: #6e6e73;">React • Angular • SignalR • LLM API Integration • RAG</span>
     </td>
     <td valign="top" style="padding: 16px 0;">
     </td>
