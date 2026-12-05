@@ -26,6 +26,7 @@ jobs:
           # Use the provided token (MY_TOKEN) if available, otherwise the runner token
           GITHUB_TOKEN: ${{ secrets.MY_TOKEN || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
 
       - name: Commit & Push
         env:
