@@ -1,200 +1,356 @@
-<div align="center" style="display: flex; flex-direction: column; align-items: center; gap: 12px;">
+<div align="center" style="padding: 48px 24px 32px;">
 
-<div style="display: flex; align-items: center; gap: 16px;">
-  <img src="./assets/logo.png" alt="" width="64" height="64" style="border-radius: 12px;">
-  <h1 style="margin: 0; font-size: 2.5rem; font-weight: 700;">Hang Kheang Taing</h1>
+# <img src="assets/logo.png" alt="Hang Kheang Taing Logo" style="width: 48px; height: 48px; vertical-align: middle; margin-right: 16px; border-radius: 8px;" /> Hang Kheang Taing
+
+**Software Engineer** · Backend & Cloud Architecture
+
+C# · .NET · PostgreSQL · AWS · Distributed Systems
+
+---
+
+### Engineering what comes next.
+
+Building systems that scale. Engineering that lasts.
+
+Software Engineer specializing in backend architecture, enterprise modernization, distributed systems, and cloud-native applications.
+
 </div>
 
-<p style="margin: 0; font-size: 1.125rem; color: #6e6e73;"><strong>Software Engineer</strong> building resilient backend systems and cloud-native platforms.</p>
-<p style="margin: 0; font-size: 0.875rem; color: #6e6e73;">Authorized to work in the U.S. without sponsorship.</p>
+<div align="center" style="margin-top: 32px; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; font-size: 0.875rem; color: #6e6e73;">
+
+<a href="https://kaitaing.netlify.app/" style="color: #0066cc; text-decoration: none;">Portfolio</a>
+<a href="https://github.com/Kheang1409" style="color: #0066cc; text-decoration: none;">GitHub</a>
+<a href="https://www.linkedin.com/in/hang-kheang-taing" style="color: #0066cc; text-decoration: none;">LinkedIn</a>
+<a href="mailto:hangkheangtaing@gmail.com" style="color: #0066cc; text-decoration: none;">Email</a>
 
 </div>
 
 ---
 
-## Featured Work
+## Engineering Philosophy
 
-<table>
-  <tr>
-    <td valign="top" width="50%" style="padding: 24px;">
-      <h3 style="margin: 0 0 8px; font-size: 1.125rem; font-weight: 600;">Open ERP</h3>
-      <p style="margin: 0 0 16px; color: #6e6e73; line-height: 1.5; font-size: 0.9375rem;">Modular ERP platform with multi-company operations, CRM, sales, purchasing, inventory, double-entry accounting, financial reporting, and automated testing.</p>
-      <p style="margin: 0; font-size: 0.875rem;"><a href="https://github.com/Kheang1409" style="color: #0066cc; text-decoration: none;">View source →</a></p>
-    </td>
-    <td valign="top" width="50%" style="padding: 24px;">
-      <h3 style="margin: 0 0 8px; font-size: 1.125rem; font-weight: 600;">AI-Powered Portfolio</h3>
-      <p style="margin: 0 0 16px; color: #6e6e73; line-height: 1.5; font-size: 0.9375rem;">C#/.NET backend with LLM integration, RAG retrieval, streaming responses, visitor tracking, and automated tests.</p>
-      <p style="margin: 0; font-size: 0.875rem;"><a href="https://kaitaing.netlify.app" style="color: #0066cc; text-decoration: none;">View live →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%" style="padding: 24px;">
-      <h3 style="margin: 0 0 8px; font-size: 1.125rem; font-weight: 600;">Job Tracker API</h3>
-      <p style="margin: 0 0 16px; color: #6e6e73; line-height: 1.5; font-size: 0.9375rem;">Service-oriented job-tracking platform with API gateway, CQRS, and domain-driven design for separation of concerns.</p>
-      <p style="margin: 0; font-size: 0.875rem;"><a href="https://github.com/Kheang1409" style="color: #0066cc; text-decoration: none;">View source →</a></p>
-    </td>
-    <td valign="top" width="50%" style="padding: 24px;">
-      <h3 style="margin: 0 0 8px; font-size: 1.125rem; font-weight: 600;">Angkor Milk Meal App</h3>
-      <p style="margin: 0 0 16px; color: #6e6e73; line-height: 1.5; font-size: 0.9375rem;">Optimized SQL queries and reporting workflows for 500+ users, improving data access and application responsiveness.</p>
-      <p style="margin: 0; font-size: 0.875rem;"><a href="https://github.com/Kheang1409" style="color: #0066cc; text-decoration: none;">View source →</a></p>
-    </td>
-  </tr>
-</table>
+<div style="max-width: 800px; margin: 0 auto; padding: 0 24px; font-size: 1.0625rem; line-height: 1.7; color: #1d1d1f;">
+
+Good engineering isn't just about making software work. It's about making it reliable, maintainable, and ready for what comes next.
+
+I approach every system with a focus on **scalability** — designing architectures that grow with demand. **Simplicity** — reducing complex legacy systems to their essential, maintainable core. **Reliability** — transactional consistency, security-first development, and operational efficiency baked in from day one.
+
+Whether modernizing a decade-old banking platform, optimizing critical queries from minutes to seconds, or building event-driven systems that process millions of transactions, the principle is the same: **build it right, build it once, build it to last.**
+
+</div>
 
 ---
 
-## Experience
+## Selected Projects
+
+<div style="max-width: 1000px; margin: 0 auto; padding: 0 24px;">
+
+### Open ERP
+
+<div style="display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; margin-bottom: 64px;">
+
+<div>
+
+A modular ERP platform designed for multi-company operations, integrating CRM, sales, purchasing, inventory, double-entry accounting, financial reporting, and operational workflows.
+
+**Engineering highlights**
+
+- Modular architecture with clean separation of concerns
+- Multi-company data isolation with row-level security
+- Role-based permissions and audit trails
+- Transactional outbox pattern for reliable event publishing
+- Background job processing with retry and observability
+- Comprehensive test suite: unit, integration, architecture, and browser tests
+
+</div>
+
+<div style="font-size: 0.8125rem; color: #6e6e73; line-height: 1.8;">
+
+**Technology Stack**
+
+- C# / .NET 10
+- Blazor WebAssembly
+- PostgreSQL
+- Docker & Testcontainers
+- xUnit, Playwright, NetArchTest
+
+</div>
+
+</div>
+
+---
+
+### AI-Powered Portfolio
+
+<div style="display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; margin-bottom: 64px;">
+
+<div>
+
+An intelligent portfolio platform combining backend engineering with AI-powered interactions — visitor tracking, contact management, and RAG-based semantic search with streaming LLM responses.
+
+**Engineering highlights**
+
+- RESTful APIs with clean domain boundaries
+- Keyword-first retrieval with semantic fallback
+- Bounded LLM context for cost control and accuracy
+- Streaming AI responses via Server-Sent Events
+- Health checks and structured logging
+- Automated unit and integration testing
+
+</div>
+
+<div style="font-size: 0.8125rem; color: #6e6e73; line-height: 1.8;">
+
+**Technology Stack**
+
+- C# / .NET / ASP.NET Core
+- MongoDB
+- LLM API Integration
+- RAG (Retrieval-Augmented Generation)
+- Docker, GitHub Actions
+
+</div>
+
+</div>
+
+<a href="https://kaitaing.netlify.app/" style="color: #0066cc; text-decoration: none; font-size: 0.875rem;">View live →</a>
+
+---
+
+### Job Tracker API
+
+<div style="display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; margin-bottom: 64px;">
+
+<div>
+
+A service-oriented job-tracking platform designed around separation of concerns and maintainable application workflows using CQRS and domain-driven design.
+
+**Engineering highlights**
+
+- API gateway routing to dedicated microservices
+- Separate user, job, and application services
+- CQRS for read/write model separation
+- Domain-driven design with bounded contexts
+- Fully containerized service deployment
+
+</div>
+
+<div style="font-size: 0.8125rem; color: #6e6e73; line-height: 1.8;">
+
+**Technology Stack**
+
+- C# / .NET / ASP.NET Core
+- Microservices Architecture
+- CQRS / DDD
+- Docker & Docker Compose
+
+</div>
+
+</div>
+
+---
+
+### Angkor Milk Meal App
+
+<div style="display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: start; margin-bottom: 32px;">
+
+<div>
+
+An operational meal-management application supporting 500+ daily users, with focus on SQL query optimization, reporting improvements, and database performance.
+
+**Engineering highlights**
+
+- SQL query optimization and index tuning
+- Reporting pipeline improvements
+- Database performance monitoring
+- Operational data accessibility for stakeholders
+
+</div>
+
+<div style="font-size: 0.8125rem; color: #6e6e73; line-height: 1.8;">
+
+**Technology Stack**
+
+- SQL / T-SQL
+- Database Optimization
+- Reporting & Analytics
+
+</div>
+
+</div>
+
+</div>
+
+---
+
+## Professional Experience
+
+<div style="max-width: 900px; margin: 0 auto; padding: 0 24px;">
 
 ### Better & Best Inc.
-**Software Engineer** · Apr 2026 – Present · Oregon, WI
 
-Develop and maintain C#/.NET backend services for POS, billing, and order-processing workflows using ASP.NET Core, AWS, and SQL. Refactor legacy application components to improve maintainability and support incremental modernization. Build RESTful APIs and AWS Lambda functions using C# and Dapper to integrate application workflows with cloud services. Optimize SQL queries, indexes, and data-access patterns to improve transaction-processing performance. Troubleshoot production issues across application, API, and database layers.
+**Software Engineer** · April 2026 – Present · Oregon, Wisconsin, USA
+
+Develop C#/.NET backend services for POS, billing, and order-processing workflows. Build RESTful APIs and AWS Lambda integrations. Modernize legacy application components. Optimize SQL queries, indexes, and data-access patterns. Troubleshoot production issues across application and database layers.
+
+---
 
 ### Sahakrinpheap Microfinance PLC
-**Senior Software Engineer** · Sep 2021 – May 2024 · Phnom Penh, Cambodia
 
-Modernized legacy banking applications by decomposing monolithic components into C#/.NET and ASP.NET Core microservices, contributing to a 40% reduction in system crashes. Developed event-driven monitoring and alerting services on Azure, improving incident response by 50% and supporting 99% system uptime. Optimized SQL Server and PostgreSQL queries, indexes, and stored procedures, reducing critical query execution times from minutes to seconds. Automated payroll and attendance workflows, reducing monthly manual processing time by seven days. Implemented API authentication and authorization using OAuth 2.0, JWT, and RBAC; mentored engineers through code reviews and technical guidance.
+**Senior Software Engineer** · September 2021 – May 2024 · Phnom Penh, Cambodia
+
+Modernized legacy banking systems using C#/.NET microservices, contributing to a **40% reduction in system crashes**. Improved incident response by **50%**. Supported **99% system uptime**. Reduced critical query execution times from minutes to seconds. Automated payroll and attendance processing, saving **seven days of monthly manual work**. Implemented OAuth 2.0, JWT, and RBAC.
+
+---
 
 ### Pathmazing Inc.
-**Software Engineer** · Mar 2021 – Sep 2021 · Phnom Penh, Cambodia
 
-Developed secure C#/.NET APIs integrating enterprise applications with third-party payment services, contributing to a 30% improvement in transaction reliability. Built ERP backend services and optimized SQL queries and reporting pipelines, reducing execution time from approximately 30 minutes to five minutes.
+**Software Engineer** · March 2021 – September 2021 · Phnom Penh, Cambodia
+
+Developed secure .NET APIs integrating third-party payment services, contributing to a **30% improvement in transaction reliability**. Optimized ERP reporting pipelines from approximately **30 minutes to five minutes**.
+
+---
 
 ### Anakut Digital Solution Co., Ltd.
-**Software Engineer** · Oct 2020 – May 2021 · Phnom Penh, Cambodia
 
-Developed C#/.NET backend services for POS and ERP platforms, automating workflows and reducing manual data-entry errors by 99%. Built RESTful APIs and SignalR features for system integration and real-time reporting, improving application responsiveness by 45%.
+**Software Engineer** · October 2020 – May 2021 · Phnom Penh, Cambodia
+
+Developed POS and ERP backend services. Reduced manual data-entry errors by **99%**. Developed REST APIs and SignalR functionality. Improved application responsiveness by **45%**.
+
+---
 
 ### Arrow Dot
-**Software Engineer** · Oct 2019 – Oct 2020 · Phnom Penh, Cambodia
 
-Developed and maintained business applications and RESTful APIs using C#, .NET, JavaScript, and SQL. Optimized database queries and supported Docker-based deployments, CI/CD workflows, code reviews, and production troubleshooting.
+**Software Engineer** · October 2019 – October 2020 · Phnom Penh, Cambodia
+
+Developed C#/.NET business applications and RESTful APIs. Optimized database queries. Supported Docker deployments, CI/CD, and production troubleshooting.
+
+</div>
 
 ---
 
-## Core Competencies
+## Technical Expertise
 
-<table>
-  <tr>
-    <td valign="top" style="padding: 16px 24px 16px 0; width: 33%;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Languages</strong><br>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=cs,py,js,ts,postgres" alt="C#, Python, JavaScript, TypeScript, SQL" />
-      </a>
-      <br><span style="font-size: 0.75rem; color: #6e6e73;">C# • Python • JavaScript • TypeScript • SQL/T-SQL</span>
-    </td>
-    <td valign="top" style="padding: 16px 24px 16px 0; width: 33%;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Backend &amp; Frameworks</strong><br>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=dotnet,spring" alt=".NET, Spring" />
-      </a>
-      <br><span style="font-size: 0.75rem; color: #6e6e73;">.NET / .NET Core / ASP.NET Core • Blazor • Entity Framework Core • Dapper • RESTful APIs • Dependency Injection</span>
-    </td>
-    <td valign="top" style="padding: 16px 0; width: 34%;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Architecture &amp; Design</strong><br>
-      <span style="font-size: 0.875rem;">Microservices, Modular Monoliths, Clean Architecture, SOLID, DDD, CQRS, Event-Driven Architecture</span>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" style="padding: 16px 24px 16px 0;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Databases &amp; Messaging</strong><br>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,kafka" alt="PostgreSQL, MongoDB, Redis, SQL Server, Kafka" />
-      </a>
-      <br><span style="font-size: 0.75rem; color: #6e6e73;">PostgreSQL • MongoDB • Redis • SQL Server • Kafka • Query Optimization • Indexing • Stored Procedures</span>
-    </td>
-    <td valign="top" style="padding: 16px 24px 16px 0;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Cloud &amp; DevOps</strong><br>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,githubactions,terraform" alt="AWS, Azure, Docker, Kubernetes, GitHub Actions, Terraform" />
-      </a>
-      <br><span style="font-size: 0.75rem; color: #6e6e73;">AWS (Lambda, EC2, S3, RDS) • Azure Functions/App Service • Docker • Kubernetes • GitHub Actions • Azure DevOps • CI/CD • Terraform</span>
-    </td>
-    <td valign="top" style="padding: 16px 0;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Security &amp; Reliability</strong><br>
-      <span style="font-size: 0.875rem;">OAuth 2.0 • JWT • RBAC • Transaction Management • Transactional Outbox • Background Jobs • Logging • Monitoring</span>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" style="padding: 16px 24px 16px 0;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Testing &amp; Practices</strong><br>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,git" alt="Jest, Vitest, Cypress, Selenium, Git" />
-      </a>
-      <br><span style="font-size: 0.75rem; color: #6e6e73;">Unit Testing • Integration Testing • Architecture Testing • Automated Testing • Git • Code Reviews • Agile/Scrum</span>
-    </td>
-    <td valign="top" style="padding: 16px 24px 16px 0;">
-      <strong style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #6e6e73;">Additional Technologies</strong><br>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=react,angular,pytorch,tensorflow" alt="React, Angular, PyTorch, TensorFlow" />
-      </a>
-      <br><span style="font-size: 0.75rem; color: #6e6e73;">React • Angular • SignalR • LLM API Integration • RAG</span>
-    </td>
-    <td valign="top" style="padding: 16px 0;">
-    </td>
-  </tr>
+<div style="max-width: 1000px; margin: 0 auto; padding: 0 24px; font-size: 0.9375rem; line-height: 1.8;">
+
+<table style="width: 100%; border-collapse: collapse;">
+<tr>
+<td style="width: 33%; vertical-align: top; padding-right: 32px;">
+
+**Backend Engineering**  
+C#, .NET, ASP.NET Core, RESTful APIs, Blazor, Entity Framework Core, Dapper, Dependency Injection
+
+**Architecture & Design**  
+Microservices, Modular Monoliths, Clean Architecture, SOLID, Domain-Driven Design, CQRS, Event-Driven Architecture, Design Patterns
+
+</td>
+<td style="width: 33%; vertical-align: top; padding-right: 32px;">
+
+**Databases & Messaging**  
+SQL Server, PostgreSQL, MongoDB, Redis, Kafka, Query Optimization, Indexing, Stored Procedures
+
+**Cloud & Infrastructure**  
+AWS Lambda, EC2, S3, RDS, Azure Functions, Azure App Service, Docker, Kubernetes, GitHub Actions, Azure DevOps, CI/CD, Terraform
+
+</td>
+<td style="width: 34%; vertical-align: top;">
+
+**Security & Reliability**  
+OAuth 2.0, JWT, RBAC, Transaction Management, Transactional Outbox, Background Jobs, Logging, Monitoring, Production Troubleshooting
+
+**Development & Testing**  
+Unit Testing, Integration Testing, Architecture Testing, Automated Testing, Git, Code Reviews, Agile/Scrum
+
+**Additional Technologies**  
+Python, JavaScript, TypeScript, React, Angular, SignalR, LLM API Integration, Retrieval-Augmented Generation
+
+</td>
+</tr>
 </table>
 
----
-
-## Education
-
-| Degree | Institution | Timeline | Location |
-|--------|-------------|----------|----------|
-| **M.S. Computer Science** | Maharishi International University | May 2024 – Expected Dec 2026 | Fairfield, IA, USA |
-| **B.S. Computer Science & Engineering** | Royal University of Phnom Penh | Nov 2016 – Nov 2020 | Phnom Penh, Cambodia |
+</div>
 
 ---
 
-## Recognition
+## Education & Recognition
 
-**Best Project & Team Effort of the Year** — Khmer Care @ Pathmazing Inc. (June 2021)
+<div style="max-width: 900px; margin: 0 auto; padding: 0 24px; font-size: 0.9375rem; line-height: 1.8;">
+
+### Education
+
+**Master of Science in Computer Science**  
+Maharishi International University · Fairfield, Iowa, USA  
+May 2024 – Expected December 2026
+
+**Bachelor of Science in Computer Science and Engineering**  
+Royal University of Phnom Penh · Phnom Penh, Cambodia  
+November 2016 – November 2020
+
+---
+
+### Recognition
+
+**Best Project & Team Effort of the Year** — Khmer Care  
+Pathmazing Inc. · June 2021
+
+</div>
 
 ---
 
 ## GitHub Activity
 
-<div align="center">
+<div align="center" style="padding: 0 24px;">
 
-<img src="https://raw.githubusercontent.com/Kheang1409/Kheang1409/main/profile-3d-contrib/profile-gitblock.svg" alt="3D Contribution Graph" width="780" />
+<img src="https://raw.githubusercontent.com/Kheang1409/Kheang1409/main/profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" style="max-width: 100%; height: auto;" />
 
 <br><br>
 
-<table>
-  <tr>
-    <td align="center" style="padding: 0 8px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kheang1409&theme=transparent" alt="GitHub Stats" width="360" />
-    </td>
-    <td align="center" style="padding: 0 8px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kheang1409&theme=transparent" alt="Top Languages" width="360" />
-    </td>
-    <td align="center" style="padding: 0 8px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kheang1409&theme=transparent" alt="Most Commit Language" width="360" />
-    </td>
-    <td align="center" style="padding: 0 8px;">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kheang1409&theme=transparent" alt="GitHub Profile Summary" width="360" />
-    </td>
-  </tr>
+<table style="width: 100%; max-width: 1200px; border-collapse: collapse; margin: 0 auto;">
+<tr>
+<td align="center" style="padding: 0 8px;">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kheang1409&theme=transparent" alt="GitHub Stats" style="max-width: 100%;" />
+</td>
+<td align="center" style="padding: 0 8px;">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kheang1409&theme=transparent" alt="Top Languages" style="max-width: 100%;" />
+</td>
+<td align="center" style="padding: 0 8px;">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kheang1409&theme=transparent" alt="Most Commit Language" style="max-width: 100%;" />
+</td>
+<td align="center" style="padding: 0 8px;">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kheang1409&theme=transparent" alt="GitHub Profile Summary" style="max-width: 100%;" />
+</td>
+</tr>
 </table>
 
 </div>
 
 ---
 
-## Let's Connect
+## Let's Build Something Meaningful
 
-<div align="center" style="margin-top: 16px;">
+<div style="max-width: 700px; margin: 0 auto; padding: 0 24px; text-align: center; font-size: 1.0625rem; line-height: 1.7; color: #1d1d1f;">
 
-<a href="https://www.linkedin.com/in/hang-kheang-taing" style="margin: 0 8px; color: #0066cc; text-decoration: none; font-weight: 500;">LinkedIn</a>
-<a href="mailto:hangkheangtaing@gmail.com" style="margin: 0 8px; color: #0066cc; text-decoration: none; font-weight: 500;">Email</a>
-<a href="https://github.com/Kheang1409" style="margin: 0 8px; color: #0066cc; text-decoration: none; font-weight: 500;">GitHub</a>
-<a href="https://kaitaing.netlify.app" style="margin: 0 8px; color: #0066cc; text-decoration: none; font-weight: 500;">Portfolio</a>
+Open to conversations about backend engineering, distributed systems, cloud architecture, and enterprise modernization.
+
+<br><br>
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-top: 16px; font-size: 0.875rem;">
+
+<a href="https://www.linkedin.com/in/hang-kheang-taing" style="color: #0066cc; text-decoration: none;">LinkedIn</a>
+<a href="mailto:hangkheangtaing@gmail.com" style="color: #0066cc; text-decoration: none;">Email</a>
+<a href="https://github.com/Kheang1409" style="color: #0066cc; text-decoration: none;">GitHub</a>
+<a href="https://kaitaing.netlify.app/" style="color: #0066cc; text-decoration: none;">Portfolio</a>
 
 </div>
 
-<div align="center" style="margin-top: 24px; color: #6e6e73; font-size: 0.8125rem;">
+</div>
 
-Open to discussions about backend systems, cloud architecture, and legacy modernization.<br>
-641-233-0129
+<br>
+
+<div align="center" style="padding: 32px 24px; color: #86868b; font-size: 0.8125rem;">
+
+—
+
+Built with precision. Designed for clarity.
 
 </div>
